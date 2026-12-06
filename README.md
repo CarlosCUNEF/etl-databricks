@@ -15,7 +15,7 @@ Sections 1 to 5 follow the README checklist of the brief. The last section is th
 | `flights.csv` | Kaggle, [2015 Flight Delays and Cancellations](https://www.kaggle.com/datasets/usdot/flight-delays), published by `usdot`. Original data: U.S. Department of Transportation, Bureau of Transportation Statistics (BTS) | 24 Nov 2026, checked again on 2 Dec 2026 | CC0: Public Domain | CSV, header, comma | 5,819,079 | 592,406,591 | 31 | scheduled flight |
 | `airports.csv` | Same dataset | 24 Nov 2026 | CC0: Public Domain | CSV, header, comma | 322 | 23,867 | 7 | airport |
 | `airlines.csv` | Same dataset | 24 Nov 2026 | CC0: Public Domain | CSV, header, comma | 14 | 359 | 2 | airline |
-| `T_MASTER_CORD.csv` | BTS TranStats, Aviation Support Tables, Master Coordinate. TODO: exact download URL | 3 Dec 2026 | U.S. Government work, public domain | CSV, header, comma, quoted text | 20,303 | TODO | 28 | airport ID and validity period |
+| `T_MASTER_CORD.csv` | BTS TranStats, Aviation Support Tables, Master Coordinate. TODO: exact download URL | 3 Dec 2026 | U.S. Government work, public domain | CSV, header, comma, quoted text | 20,303 | 4,048,134  | 28 | airport ID and validity period |
 
 Record counts exclude the header. They were checked in Databricks against the files in the volume, and the Bronze tables have the same counts.
 
