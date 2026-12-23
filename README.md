@@ -115,7 +115,7 @@ Every notebook starts with `%run ./00_setup`. The setup stops the run if the sch
 
 The Job parameters are `catalog`, `schema` and `raw_path`, the three widgets of `00_setup`. To launch it: Workflows → Jobs → `etl_flights_pipeline` → Run now. If `08` fails, the tasks after it do not run.
 
-Job runs used for the report: LINK_TO_JOB_RUNS
+Job runs used for the report: the two runs of 20/12/2026, before the Part 1 corrections (screenshots in `docs/`). After the corrections, the notebooks were run by hand on 23/12/2026. For the six Gold tables, `11_gold_rerun_check` saved the same row count, measure total and content hash as in the second Job run, so the corrections did not change Gold.
 
 The notebooks in this repository were run by hand from `00` to `12` and exported with their outputs. A Job run keeps its outputs on the run page and not in the notebook.
 
@@ -189,8 +189,8 @@ The first five rows apply the lecturer's comments on Part 1. They add load field
 
 | Member | Notebooks and tasks | Reviewed and merged |
 |---|---|---|
-| Carlos Rodrigo | `00_setup` (Gold names, business rules, `add_gold_metadata`), `08_gold_validate`, README. Corrections of Part 1 in `00_setup`, `01`, `01b`, `03` and `05`. Report: context and changes, ETL flow diagram, load strategy, ETL versus ELT, OLTP versus OLAP, conclusions and final assembly. Complete run, export of the notebooks and the two Job runs | `07_gold_fact_flights`, `11_gold_rerun_check` |
-| Jose Miguel Serrano | `07_gold_fact_flights`, `11_gold_rerun_check`, Job `etl_flights_pipeline`. Report: integration, bottleneck, lineage and risks | `00_setup`, `08_gold_validate` |
+| Carlos Rodrigo | `00_setup` (Gold names, business rules, `add_gold_metadata`), `08_gold_validate`, README. Corrections of Part 1 in `00_setup`, `01`, `01b`, `03` and `05`. Report: context and changes, ETL flow diagram, load strategy, ETL versus ELT, OLTP versus OLAP, conclusions and final assembly. Complete run and export of the notebooks | `07_gold_fact_flights`, `11_gold_rerun_check` |
+| Jose Miguel Serrano | `07_gold_fact_flights`, `11_gold_rerun_check`, Job `etl_flights_pipeline` and its two runs. Report: integration, bottleneck, lineage and risks | `00_setup`, `08_gold_validate` |
 | Javier González | `06_gold_dimensions`, `10_gold_airport_month_hour`, value of `MIN_FLIGHTS_CELL`, independent validation of BQ1 in `09`. Report: Gold model and BQ2 results | `09_gold_airline_month` |
 | Alejandro Alcázar | `09_gold_airline_month`, independent validation of BQ2 in `10`, Gold data dictionary. Report: BQ1 results | `06_gold_dimensions`, `10_gold_airport_month_hour` |
 
