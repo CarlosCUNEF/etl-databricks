@@ -194,6 +194,6 @@ The first five rows apply the lecturer's comments on Part 1. They add load field
 | Javier González | `06_gold_dimensions`, `10_gold_airport_month_hour`, value of `MIN_FLIGHTS_CELL`, independent validation of BQ1 in `09`. Report: Gold model and BQ2 results | `09_gold_airline_month` |
 | Alejandro Alcázar | `09_gold_airline_month`, independent validation of BQ2 in `10`, Gold data dictionary. Report: BQ1 results | `06_gold_dimensions`, `10_gold_airport_month_hour` |
 
-The commit history of this repository shows the work of each member.
+The commit history of the repository shows the work of each member: https://github.com/CarlosCUNEF/etl-databricks/commits/main
 
 **References:** [Kaggle source and licence](https://www.kaggle.com/datasets/usdot/flight-delays) · [BTS TranStats](https://www.transtats.bts.gov/) · [Delta Lake tables](https://docs.databricks.com/aws/en/delta/) · [Unity Catalog volumes](https://docs.databricks.com/aws/en/volumes/) · [Lakeflow Jobs](https://docs.databricks.com/aws/en/jobs/) · [Delta MERGE](https://docs.databricks.com/aws/en/delta/merge)
